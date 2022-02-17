@@ -21,7 +21,7 @@ The necessary steps are:
       * libwnck22 for something or another
       * if a plugin is throwing a .NET error about how $YOURLIBRARY-sharp is missing, see if that library is lurking in the package repo...
    * I don't know what the situation looks like on arch or fedora. But it might be ok?
-3. put something on your path, so docky can actually run I'm using a variation of the `/usr/bin/docky` file from the release:
+3. put something on your path, so docky can actually run. I'm using a variation of the `/usr/bin/docky` file from the release:
 ```
 #!/bin/sh
 
