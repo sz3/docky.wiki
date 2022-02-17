@@ -7,10 +7,10 @@ Because:
 ... it is possible to run the old release of Docky on modern linux even though it is no longer maintained and in various package repos.
 
 The necessary steps are:
-1. the 2.2.1.1 release (mirrored [here](https://github.com/sz3/docky/releases/tag/2.2.1.1))
-    * the data.tar.xz contains the compiled docky application, and should be extracted somewhere on your system. For example, /opt/docky. You can also extract it to / (like the package was originally built).
+1. download the 2.2.1.1 release (mirrored [here](https://github.com/sz3/docky/releases/tag/2.2.1.1))
+    * the data.tar.xz contains the compiled docky application, and should be extracted somewhere on your system. For example, `/opt/docky`. You can also extract it to `/` (like the package was originally built).
    * you likely need to install into root for locale/themes to work. But I have not tested those -- there may be other issues with them.
-2. these apt dependencies:
+2. install these apt dependencies:
    * `libwnck22 libmono-posix4.0-cil libgtk2.0-cil libdbus-glib2.0-cil libnotify0.4-cil libgkeyfile1.0-cil`
    * the above are the debian packages I installed (on MX Linux 21). The specific .NET libraries needed are:
       * gdk-sharp (libgtk2.0-cil)
@@ -20,7 +20,7 @@ The necessary steps are:
       * Mono.Posix, Version=4.0.0.0 (libmono-posix4.0-cil)
       * libwnck22 for something or another
       * if a plugin is throwing a .NET error about how $YOURLIBRARY-sharp is missing, see if that library is lurking in the package repo...
-  * I don't know what the situation looks like on arch or fedora. But it might be ok?
+   * I don't know what the situation looks like on arch or fedora. But it might be ok?
 3. put something on your path, so docky can actually run I'm using a variation of the `/usr/bin/docky` file from the release:
 ```
 #!/bin/sh
@@ -32,11 +32,12 @@ DOCKY_EXE="/opt/docky/usr/lib/docky/Docky.exe"
 
 exec mono  "$DOCKY_EXE"  "$@"
 ```
-   * this script needs to be (1) on your path (for example, in /usr/bin), (2) executable (chmod +x /usr/bin/docky). Just as a reminder.
+
+   * this script needs to be (1) on your path (for example, in `/usr/bin`), (2) executable (`chmod +x /usr/bin/docky`). Just as a reminder.
 4. That's it. Docky should now run.
 
 Caveats:
-* some plugins are broken. Weather has been for a long time, and the disk mounter crashes Docky when you try to run it. As such, I recommend not using the disk mounter plugin.
+* some plugins are broken. Weather has been for a long time, and the disk mounter crashes Docky when you try to run it. I recommend not using the disk mounter plugin.
 * I don't know the status of themes/locales. They might work. They might not.
 
 ![It works, I promise](https://user-images.githubusercontent.com/5728104/154384401-f8654371-9fb5-4882-b223-fabcc2d9f5a5.gif)
