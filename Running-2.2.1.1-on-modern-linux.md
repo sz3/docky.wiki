@@ -4,7 +4,7 @@ Because:
 * .NET is a Microsoft technology
 * Microsoft has a(n appreciated) fascination with backwards compatibility
 
-... it is possible to run the old release of Docky on modern linux even though it is no longer maintained and in various package repos.
+... it is possible to run the old release of Docky on modern linux even though it is no longer maintained or in various software repos.
 
 The necessary steps are:
 1. download the 2.2.1.1 release (mirrored [here](https://github.com/sz3/docky/releases/tag/2.2.1.1))
