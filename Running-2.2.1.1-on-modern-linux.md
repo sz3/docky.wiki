@@ -3,6 +3,7 @@ Because:
 * mono is a .NET implementation
 * .NET is a Microsoft technology
 * Microsoft has a(n appreciated) fascination with backwards compatibility
+
 ... it is possible to run the old release of Docky on modern linux even though it is no longer maintained and in various package repos.
 
 The necessary steps are:
