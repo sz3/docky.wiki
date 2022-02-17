@@ -7,7 +7,7 @@ Because:
 ... it is possible to run the old release of Docky on modern linux even though it is no longer maintained or in various software repos.
 
 The necessary steps are:
-1. download the 2.2.1.1 release (mirrored [here](https://github.com/sz3/docky/releases/tag/2.2.1.1))
+1. download the 2.2.1.1 release (mirrored [here](https://github.com/sz3/docky/releases/tag/2.2.1.1) and [here](https://packages.debian.org/stretch/all/docky/download))
     * the data.tar.xz contains the compiled docky application, and should be extracted somewhere on your system. For example, `/opt/docky`. You can also extract it to `/` (like the package was originally built).
    * you likely need to install into root for locale/themes to work. But I have not tested those -- there may be other issues with them.
 2. install these apt dependencies:
