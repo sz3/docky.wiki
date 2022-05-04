@@ -6,6 +6,8 @@ Because:
 
 ... it is possible to run the old release of Docky on modern linux even though it is no longer maintained or in various software repos.
 
+The focus here is on debian-based linux, specifically MX Linux 21 and Linux Mint 20.x (+ Ubuntu 20.04). I haven't tried this on other distros, but the theory likely holds.
+
 The necessary steps are:
 1. download the 2.2.1.1 release (mirrored [here](https://github.com/sz3/docky/releases/tag/2.2.1.1) and [here](https://packages.debian.org/stretch/all/docky/download))
     * the data.tar.xz contains the compiled docky application, and should be extracted somewhere on your system. For example, `/opt/docky`. You can also extract it to `/` (like the package was originally built).
