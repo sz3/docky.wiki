@@ -11,16 +11,21 @@ The necessary steps are:
     * the data.tar.xz contains the compiled docky application, and should be extracted somewhere on your system. For example, `/opt/docky`. You can also extract it to `/` (like the package was originally built).
    * you likely need to install into root for locale/themes to work. But I have not tested those -- there may be other issues with them.
 2. install these apt dependencies:
-   * `libwnck22 libmono-posix4.0-cil libgtk2.0-cil libdbus-glib2.0-cil libnotify0.4-cil libgkeyfile1.0-cil`
-   * the above are the debian packages I installed (on MX Linux 21). The specific .NET libraries needed are:
+   * `libwnck22 libmono-posix4.0-cil libgtk2.0-cil libdbus-glib2.0-cil libnotify0.4-cil libgkeyfile1.0-cil libmono-addins0.2-cil`
+      * on ubuntu 20.04 or Linux Mint 20.x, you'll also need to install [`libgconf2.0-cil`](https://packages.debian.org/stretch/all/libgconf2.0-cil/download), which is (sadly) not in the package repos. (depends on `libgconf-2 libdbus-glib-1`, which are)
+          * However, you can `dpkg -i libgconf2.0-cil_2.24.2-4_all.deb` from ubuntu 18.04 or [debian stretch](https://packages.debian.org/stretch/all/libgconf2.0-cil/download).
+   * The specific .NET libraries needed are:
+      * gconf-sharp (libgconf2.0-cil)
+          * this is the biggest hurdle on ubuntu/mint -- the libgconf2.0-cil package is no longer maintained. See above.
       * gdk-sharp (libgtk2.0-cil)
       * dbus-sharp-glib (libdbus-glib2.0-cil)
       * notify-sharp (libnotify0.4-cil)
       * gkeyfile-sharp (libgkeyfile1.0-cil)
+      * Mono.Addins (libmono-addins0.2-cil)
       * Mono.Posix, Version=4.0.0.0 (libmono-posix4.0-cil)
       * libwnck22 for something or another
       * if a plugin is throwing a .NET error about how $YOURLIBRARY-sharp is missing, see if that library is lurking in the package repo...
-   * I don't know what the situation looks like on arch or fedora. But it might be ok?
+   * I don't know what the situation looks like on arch or fedora. But it might be similar?
 3. put something on your path, so docky can actually run. I'm using a variation of the `/usr/bin/docky` file from the release:
 ```
 #!/bin/sh
