@@ -14,7 +14,7 @@ The necessary steps are:
    * you likely need to install into root for locale/themes to work. But I have not tested those -- there may be other issues with them.
 2. install these apt dependencies:
    * `libwnck22 libmono-posix4.0-cil libgtk2.0-cil libdbus-glib2.0-cil libnotify0.4-cil libgkeyfile1.0-cil libmono-addins0.2-cil`
-      * on ubuntu 20.04 or Linux Mint 20.x, you'll also need to install [`libgconf2.0-cil`](https://packages.debian.org/stretch/all/libgconf2.0-cil/download), which is (sadly) not in the package repos. (depends on `libgconf-2 libdbus-glib-1`, which are)
+      * on ubuntu 20.04 or Linux Mint 20.x, you'll also need to install [`libgconf2.0-cil`](https://packages.debian.org/stretch/all/libgconf2.0-cil/download), which is (sadly) not in the package repos. (it depends on `libgconf-2-4`, which is)
           * However, you can `dpkg -i libgconf2.0-cil_2.24.2-4_all.deb` from ubuntu 18.04 or [debian stretch](https://packages.debian.org/stretch/all/libgconf2.0-cil/download).
    * The specific .NET libraries needed are:
       * gconf-sharp (libgconf2.0-cil)
